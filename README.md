@@ -1,0 +1,1 @@
+yeaa i just learn python from this guessing game and trying out a linux mint on my mac lmao.
